@@ -14,7 +14,7 @@ services:
       - db_data:/var/lib/postgresql/data
 
   app:
-    image: nextcloud:31@sha256:07ec73cc816e58d6f45a162cd53ef886462c29271a23fc68d0124cec276e3767   # one major version at a time: Nextcloud can't skip majors on upgrade
+    image: nextcloud:33@sha256:1724bdb4c29988493acf2e2ac0fc980fdae78c3e4bec76b91e6e790df824ca01   # one major version at a time: Nextcloud can't skip majors on upgrade
     container_name: nextcloud_app
     restart: unless-stopped
     depends_on:
